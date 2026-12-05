@@ -1,0 +1,83 @@
+prestige-gui:
+  title: "&8Team Prestige"
+  rows: 6
+  current: { slot: 11, material: NETHER_STAR }
+  next: { slot: 15, material: BEACON }
+  requirements: { slot: 29, material: WRITABLE_BOOK }
+  rewards: { slot: 31, material: CHEST }
+  upgrade: { slot: 33, material: EMERALD_BLOCK }
+  back: { slot: 49, material: ARROW }
+admin-gui:
+  title: "&8CoreTeams Investigation"
+  rows: 6
+  page-size: 45
+  home:
+    global: { slot: 10, material: CLOCK, name: "&bGlobal Activity", lore: "&7Click to investigate" }
+    teams: { slot: 11, material: SHIELD, name: "&bTeams", lore: "&7Click to investigate" }
+    players: { slot: 12, material: PLAYER_HEAD, name: "&bPlayers", lore: "&7Click to investigate" }
+    finance: { slot: 13, material: GOLD_INGOT, name: "&bFinance", lore: "&7Click to investigate" }
+    prestige: { slot: 14, material: NETHER_STAR, name: "&bPrestige", lore: "&7Click to investigate" }
+    membership: { slot: 15, material: NAME_TAG, name: "&bMembership", lore: "&7Click to investigate" }
+    storage: { slot: 16, material: ENDER_CHEST, name: "&bStorage", lore: "&7Click to investigate" }
+    objectives: { slot: 19, material: EXPERIENCE_BOTTLE, name: "&bPoints / Objectives", lore: "&7Click to investigate" }
+    rewards: { slot: 20, material: COMMAND_BLOCK, name: "&bReward Jobs", lore: "&7Click to investigate" }
+    alerts: { slot: 21, material: REDSTONE_TORCH, name: "&bAlerts / Suspicious", lore: "&7Click to investigate" }
+    failed: { slot: 22, material: BARRIER, name: "&bFailed Actions", lore: "&7Click to investigate" }
+    admin: { slot: 23, material: WRITABLE_BOOK, name: "&bAdmin Actions", lore: "&7Click to investigate" }
+team-inspection:
+  title: "&8Inspect • %team%"
+  buttons:
+    members: { slot: 19, material: PLAYER_HEAD, name: "&eMembers", lore: "&7Click to investigate" }
+    finance: { slot: 20, material: GOLD_INGOT, name: "&eFinance", lore: "&7Click to investigate" }
+    prestige: { slot: 21, material: NETHER_STAR, name: "&ePrestige History", lore: "&7Click to investigate" }
+    storage: { slot: 22, material: ENDER_CHEST, name: "&eStorage Activity", lore: "&7Click to investigate" }
+    objectives: { slot: 23, material: EXPERIENCE_BOTTLE, name: "&ePoints / Objectives", lore: "&7Click to investigate" }
+    rewards: { slot: 24, material: COMMAND_BLOCK, name: "&eRewards", lore: "&7Click to investigate" }
+    audit: { slot: 25, material: BOOK, name: "&eFull Audit Log", lore: "&7Click to investigate" }
+    alerts: { slot: 26, material: REDSTONE_TORCH, name: "&eAlerts", lore: "&7Click to investigate" }
+    admin: { slot: 27, material: ANVIL, name: "&eAdmin Tools", lore: "&7Click to investigate" }
+team-members:
+  title: "&8Members • %team%"
+player-inspection:
+  title: "&8Player • %player%"
+finance:
+  title: "&8Finance • %team%"
+  row-material: GOLD_INGOT
+prestige-history: { title: "&8Prestige History", material: NETHER_STAR }
+storage-activity: { title: "&8Storage Activity", material: ENDER_CHEST }
+reward-jobs:
+  title: "&8Reward Jobs"
+  material: COMMAND_BLOCK
+  detail-title: "&8Reward Job"
+  retry: { slot: 30, material: REPEATER, name: "&eRetry Reward" }
+  resolve: { slot: 32, material: LIME_DYE, name: "&aMark Manually Resolved" }
+alerts: { title: "&8Alerts / Suspicious", material: REDSTONE_TORCH }
+audit-list:
+  title: "&8Audit Log • Page %page%"
+  category-materials:
+    team: PAPER
+    member: PLAYER_HEAD
+    bank: GOLD_INGOT
+    prestige: NETHER_STAR
+    storage: ENDER_CHEST
+    points: EXPERIENCE_BOTTLE
+    objective: EXPERIENCE_BOTTLE
+    admin: COMMAND_BLOCK
+    system: COMPARATOR
+navigation:
+  previous: { slot: 45, material: ARROW, name: "&ePrevious" }
+  back: { slot: 49, material: BARRIER, name: "&cBack" }
+  next: { slot: 53, material: ARROW, name: "&eNext" }
+admin-confirmation:
+  title: "&8Confirm • %action%"
+  details: { slot: 13, material: WRITABLE_BOOK }
+  confirm: { slot: 11, material: LIME_CONCRETE, name: "&aCONFIRM" }
+  cancel: { slot: 15, material: RED_CONCRETE, name: "&cCANCEL" }
+leaderboards:
+  title: "&8Team Rankings"
+  rows: 6
+player-team-menu:
+  prestige: { material: NETHER_STAR, name: "&bTeam Prestige" }
+  objectives: { material: WRITABLE_BOOK, name: "&eObjectives" }
+  vault: { material: ENDER_CHEST, name: "&dTeam Vault" }
+  rankings: { material: GOLD_BLOCK, name: "&6Team Rankings" }

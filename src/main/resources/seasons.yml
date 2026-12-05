@@ -1,0 +1,5 @@
+enabled: true
+current-season-id: season-1
+automatic-reset: false
+archive-before-reset: true
+leaderboard-cache-seconds: 60

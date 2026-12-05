@@ -1,0 +1,1437 @@
+{
+  "name": "CoreTeams",
+  "repo": "CoreTeams",
+  "version": "1.0.1",
+  "live": true,
+  "artifact": "artifacts/CoreTeams-1.0.1.jar",
+  "sha256": "314758f042fc3921859815335f9cac4b3d5bd1aa1f7d9f5d5acb6ca56ff84ad8",
+  "source_root": "G:/Github Repos/CoreTeams/CoreTeams",
+  "source_files": [
+    {
+      "class": "dev/xf3d3/ultimateteams/UltimateTeams",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\UltimateTeams.java",
+      "sha256": "b928145677607dad17f1b977abd4e729a6bd42e6118be97f03663d8f3e786343",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\UltimateTeams.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/CoreTeamsAPI",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\CoreTeamsAPI.java",
+      "sha256": "52c9953947b11366d96b6df828a3ffa9725375210fba3bf6c0424f134a97db00",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\CoreTeamsAPI.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/UltimateTeamsAPI",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\UltimateTeamsAPI.java",
+      "sha256": "40b79697c94582828e04ac58414b309a306b0ac90ab4d2b541b53fc5f4f891a4",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\UltimateTeamsAPI.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamAllyAddEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamAllyAddEvent.java",
+      "sha256": "8c28f0aeb6f16c5b5a0d34aabfbab9b301d6cdea4ba9affae917aa2de1fe89e5",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamAllyAddEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamAllyRemoveEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamAllyRemoveEvent.java",
+      "sha256": "4b0a2a19457fd963ce4e3ad1e60095b0207f257346a9df6624e82f106a216626",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamAllyRemoveEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamBankDepositEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamBankDepositEvent.java",
+      "sha256": "bb75ee42a687460fbb3f05894e0bd8afe1addccbabb45ada7f03f65ab0341d66",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamBankDepositEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamBankTransactionEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamBankTransactionEvent.java",
+      "sha256": "b7b80b36ad5ca00898d7a4e236f6d0e8eeb0de936a24de9011685b682f278a69",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamBankTransactionEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamBankWithdrawEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamBankWithdrawEvent.java",
+      "sha256": "d637bdc4e5342a8b94b9706d1b5fbe4734223d96eb763e48ac9167310e374fdd",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamBankWithdrawEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamCreateEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamCreateEvent.java",
+      "sha256": "ee4978d82a93bc1e0a9d41a0b0e6f23c3eaa192bac88d7a1232bab4423d2eefd",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamCreateEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamDisbandEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamDisbandEvent.java",
+      "sha256": "2b04805bf386d26ba4bf9d9b5861c36f8f6eb78e8e29ba3ec2f70adbc5a2717d",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamDisbandEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamEnemyAddEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamEnemyAddEvent.java",
+      "sha256": "b2c4fd1786ae045c0b46b18320de3bc9e6b5acc025c772143ce0cb088cc78dcd",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamEnemyAddEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamEnemyRemoveEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamEnemyRemoveEvent.java",
+      "sha256": "922880937685307e9e8b5d01854d3bb40fa1f0fd73010bf16a52978cc37d7d7e",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamEnemyRemoveEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamFriendlyFireEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamFriendlyFireEvent.java",
+      "sha256": "2514ae845ffbf4f27b9f0053929568beb4cc5487f4908b4b88b2b40e0ba94680",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamFriendlyFireEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamHomeCreateEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamHomeCreateEvent.java",
+      "sha256": "d3396c4057b033c3c1f98b8aaaa3f8ec4adc04a1e63566e7724b8666b699ecb1",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamHomeCreateEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamHomeDeleteEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamHomeDeleteEvent.java",
+      "sha256": "fcb60cbc3550e8dd7c20c4648c2236cc1a478e6a2aa6c4fb3b803f4c5fd36f83",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamHomeDeleteEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamMemberJoinEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamMemberJoinEvent.java",
+      "sha256": "62f2d0757f11a9bfe98d8d972834ad83a5a15cd81564040f1bb55d0885199cd8",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamMemberJoinEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamMemberLeaveEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamMemberLeaveEvent.java",
+      "sha256": "139a591e975358235b1e36af4fc0c9c7143c97e6b119803c066cca4a56405b5c",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamMemberLeaveEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamObjectiveCompleteEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamObjectiveCompleteEvent.java",
+      "sha256": "5e621267c4e47202ab34c740c2212aa11225db334948276bde4deff5be4839c0",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamObjectiveCompleteEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamPointsChangeEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamPointsChangeEvent.java",
+      "sha256": "87786a703ec044881cc80ca6251b373e4e85f8eb6f1ad37ba43f210754b7e9b7",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamPointsChangeEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamPreCreateEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamPreCreateEvent.java",
+      "sha256": "d442d8aced41c24eb8aab25741baecf49e2cbcdfe0feb1c0c510001325a78add",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamPreCreateEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamPrestigePreUpgradeEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamPrestigePreUpgradeEvent.java",
+      "sha256": "bf866ccc55e34e900ab5381d11c35ca4a82e04e52f06adb6c9acc97840172c43",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamPrestigePreUpgradeEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamPrestigeUpgradeEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamPrestigeUpgradeEvent.java",
+      "sha256": "080738c820d49a9013a443dbc27f2df265743caf93bdcdd5c2916f1dc54dbce0",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamPrestigeUpgradeEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamTeleportEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamTeleportEvent.java",
+      "sha256": "19395b0067dce6519b5949c83311f8ca659c49cea2331dcedbf5db0233c009c9",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamTeleportEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamTransferOwnershipEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamTransferOwnershipEvent.java",
+      "sha256": "11f134e4b64839be3005b1d3baa592d5d97a1e541407ca6e494f86e043538b6b",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamTransferOwnershipEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamWarpDeleteEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamWarpDeleteEvent.java",
+      "sha256": "454fa14f01682f1de19dce32041bb7a85d38f3529ac33a2dcd349ad0b2ffb5db",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamWarpDeleteEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/api/events/TeamWarpSetEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamWarpSetEvent.java",
+      "sha256": "7fcc76016e2ed676ce2eb2fce5be055881e81dd0cdd05f4f342bc4f55526828d",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\api\\events\\TeamWarpSetEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/TeamAdmin",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\TeamAdmin.java",
+      "sha256": "a620ac753af1c244117ee6ed222d1981d1e13e4358fecfaf4d235ce335286cb6",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\TeamAdmin.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/TeamCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\TeamCommand.java",
+      "sha256": "606e998cd0b2898fb07d569522ef772255ff64f9a840009f4c1c06eea3c339f7",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\TeamCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/chat/TeamAllyChatCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\chat\\TeamAllyChatCommand.java",
+      "sha256": "a811710da23bfef3f1346f7246534753ab4358a0f813d63fcedf596c70e759ca",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\chat\\TeamAllyChatCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/chat/TeamChatCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\chat\\TeamChatCommand.java",
+      "sha256": "ea30cf1d9644a7bb0a05fa38810a290f8a2ad4f167d851562eb7e0b7748d75ee",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\chat\\TeamChatCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/chat/TeamChatSpyCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\chat\\TeamChatSpyCommand.java",
+      "sha256": "f34c54c50b976b68615d9f5e3b549a5d8c68f609923f497a592a5be042b51e13",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\chat\\TeamChatSpyCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/TeamCreateSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamCreateSubCommand.java",
+      "sha256": "d218e9fb79aade20b5d5c4bbc49be6f4f976dc402be8d3dcda0204b8673868e2",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamCreateSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/TeamInfoSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamInfoSubCommand.java",
+      "sha256": "a918f12f89d34ad1218504cb368c56738893509005ca36ed746c8184de4d072a",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamInfoSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/TeamListSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamListSubCommand.java",
+      "sha256": "2eaa520f14b8c5901d37ac34a8eb648b5817ce5a131760dcd8ca23d1ee9383cb",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamListSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/TeamMotdSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamMotdSubCommand.java",
+      "sha256": "56bb25dbdc84292153896310c7c0c5ba11ec1949d6a6630bfdd113b2709e0645",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamMotdSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/TeamPermissionsSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamPermissionsSubCommand.java",
+      "sha256": "9589914c9c358246d3ec4a0856305afe82b7edc1b93f2f0fd984d31e223d691d",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamPermissionsSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/TeamPrefixSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamPrefixSubCommand.java",
+      "sha256": "517bbe0e39c05fbd08d4ea096e8633b049cefd0ac1e1cb1fe1ee4518e97fe09e",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamPrefixSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/TeamRenameSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamRenameSubCommand.java",
+      "sha256": "42b458a8746aa03c77ab577a3556de8118834a84393ec0b64bf7f3480fe4cbf4",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\TeamRenameSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/disband/TeamDisbandConfirmSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\disband\\TeamDisbandConfirmSubCommand.java",
+      "sha256": "79490eb0c3fded197eebca039f0f6693a67aa7de03d4bf064fec53758b0c6989",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\disband\\TeamDisbandConfirmSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/disband/TeamDisbandSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\disband\\TeamDisbandSubCommand.java",
+      "sha256": "2da44ec5a4b7385443cd61b40517a43d2bd52b745afd019e6b3208b090d2190d",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\disband\\TeamDisbandSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/echest/TeamAdminEnderChestSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\echest\\TeamAdminEnderChestSubCommand.java",
+      "sha256": "3c28abe7aa08cb5b48058268176f62577832368b7e99063d3c0ecc981403db4c",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\echest\\TeamAdminEnderChestSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/echest/TeamEnderChestRollbackSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\echest\\TeamEnderChestRollbackSubCommand.java",
+      "sha256": "e564e7c2bfc01128069505d92ef301d7edb06bcf535b9d49e9d8cd6dc7759f77",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\echest\\TeamEnderChestRollbackSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/echest/TeamEnderChestSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\echest\\TeamEnderChestSubCommand.java",
+      "sha256": "984148204b329450ad1c485f8bbbdec3ee4e08f7b296744c620e513582ad1612",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\echest\\TeamEnderChestSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/economy/TeamBankSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\economy\\TeamBankSubCommand.java",
+      "sha256": "a088e36119a82b3d81b8d8bc363eebe0744131f2757accd12040c0e65a916f37",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\economy\\TeamBankSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/economy/TeamFeeSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\economy\\TeamFeeSubCommand.java",
+      "sha256": "37c0df41b1ef8c0fdde0ba5a0519181cf6ab9a0d88aa2581c60e168fa166eff4",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\economy\\TeamFeeSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/home/TeamDelHomeSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\home\\TeamDelHomeSubCommand.java",
+      "sha256": "b885932df50cde1a7821773d9b067866a3e12a57349dfc171669fb08905e508e",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\home\\TeamDelHomeSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/home/TeamHomeSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\home\\TeamHomeSubCommand.java",
+      "sha256": "e33219b71e4365cc2fff4bf6037e5fbc444ff2ee5b04db1ffb0bd558541f325f",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\home\\TeamHomeSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/home/TeamSetHomeSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\home\\TeamSetHomeSubCommand.java",
+      "sha256": "712c38720b63a4790575242a8f249925cdbae58ef512dd578658ee771cc8fb9c",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\home\\TeamSetHomeSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/members/TeamInviteSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamInviteSubCommand.java",
+      "sha256": "5360eef0907550037f21291c347ee2c8a47c530335ae6d5f0eba57ba54fb2728",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamInviteSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/members/TeamInvites",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamInvites.java",
+      "sha256": "bc63fda6044e88e0ab1be415d76a0cf965b25074b7cfc9e1953123812e3da8ff",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamInvites.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/members/TeamKickSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamKickSubCommand.java",
+      "sha256": "5a97bf41aac51467c90100070e8c918eef889e757137d2552ac2466182a65956",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamKickSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/members/TeamLeaveSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamLeaveSubCommand.java",
+      "sha256": "5a8818d34035db7aee3588f839ee896e271440a03c1a42c4dd1bd2f122b63f4b",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamLeaveSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/members/TeamManagersSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamManagersSubCommand.java",
+      "sha256": "c3a61a9ffedb51ff1c018bdf17cbb4e34cfc37736e79534ca31b56dcf6f193f0",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamManagersSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/members/TeamPvpSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamPvpSubCommand.java",
+      "sha256": "fd54c1495b00d3fdd52ce94db389c640eaa911f3c93f92a331e22a89decd0f0f",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamPvpSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/members/TeamTransferOwnerSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamTransferOwnerSubCommand.java",
+      "sha256": "cf46397ae2be9e22985e5684781aad94d950a450fbd9b7a617756faa8d006f6d",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\members\\TeamTransferOwnerSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/relations/TeamAllySubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\relations\\TeamAllySubCommand.java",
+      "sha256": "9b0defc41a164165faed7d3862fd4460013993980357fad2b4b7dd3537a23f97",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\relations\\TeamAllySubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/relations/TeamEnemySubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\relations\\TeamEnemySubCommand.java",
+      "sha256": "d073424251b1cb3c376e4b5638aae33dbd467b044f492b3d46041665a44b345e",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\relations\\TeamEnemySubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/warps/TeamDelWarpSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\warps\\TeamDelWarpSubCommand.java",
+      "sha256": "9ee58df61fe03b9c4169326afc7fb043e8e904b71ac2df96b9948c6b5b3e417c",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\warps\\TeamDelWarpSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/warps/TeamSetWarpSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\warps\\TeamSetWarpSubCommand.java",
+      "sha256": "a9c66ba9e66b33ccfa653e72659ffe8887556d14805988a76c7e3a8a5519cd51",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\warps\\TeamSetWarpSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/commands/subCommands/warps/TeamWarpSubCommand",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\warps\\TeamWarpSubCommand.java",
+      "sha256": "e8c160dfad983a935bdbe72348aea00ed7c10e4dcf204be56b227ec7b8a77305",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\commands\\subCommands\\warps\\TeamWarpSubCommand.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/config/Messages",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\config\\Messages.java",
+      "sha256": "ce0572456583b3a2e242aad7f77094be9a68f2a865f2801a45b04ff979951eb0",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\config\\Messages.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/config/Settings",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\config\\Settings.java",
+      "sha256": "b6d2986dce5135158316b6d5f0ebe89bee9ab469a108cd1bf83de3d5ea689824",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\config\\Settings.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/config/TeamsGui",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\config\\TeamsGui.java",
+      "sha256": "b77a0c068323b9bf7a72ff6ce0e64c650188e6e8222e122198818db6efb6f18a",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\config\\TeamsGui.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/admin/AdminConfirmationService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\admin\\AdminConfirmationService.java",
+      "sha256": "b6094aa6d094d86e2547a87e1d32e0d86e5666b5ab0361502ee6b2ce1e7eb21f",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\admin\\AdminConfirmationService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/admin/CoreAdminService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\admin\\CoreAdminService.java",
+      "sha256": "02a9c59b73ab4b8410885a22592963f4beac4f5c592109d9d168baec4357e4ad",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\admin\\CoreAdminService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/audit/AlertService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\audit\\AlertService.java",
+      "sha256": "c1e21c8fb7c6106521fbb2602fdc66ad30a64f358c7f6a3e14e04df92d59a75c",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\audit\\AlertService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/audit/AuditService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\audit\\AuditService.java",
+      "sha256": "315f145ea67bc3fb85866554e333ed93c7df34e7744043dd409a8e18f8335d8b",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\audit\\AuditService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/audit/CoreAuditListener",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\audit\\CoreAuditListener.java",
+      "sha256": "3a0dd8a87e9d332df452ae569b888fcb834fe3fc58f8c7e441c2aa0e05af6b27",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\audit\\CoreAuditListener.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/audit/IntegrityService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\audit\\IntegrityService.java",
+      "sha256": "e68494acc3c77cc7747d5f2e9a01ceaceb0a6346de00d2e6f7569c2fc43a5ed5",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\audit\\IntegrityService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/bank/TeamBankService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\bank\\TeamBankService.java",
+      "sha256": "f7d72f7b20f7545d9d957935926b11d33deddc75a67a133d7db479b83848e134",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\bank\\TeamBankService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/config/CoreConfigManager",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\config\\CoreConfigManager.java",
+      "sha256": "ee8b90eabd36b4313895d5529d17d4ed7d74a72d97e1a351b22a966baee41b29",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\config\\CoreConfigManager.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/economy/EconomyProvider",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\economy\\EconomyProvider.java",
+      "sha256": "4c9337ec9cd22f4bda7bb64834d069c27fcbf24490452b6365e5d20a3a002cb4",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\economy\\EconomyProvider.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/economy/VaultEconomyProvider",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\economy\\VaultEconomyProvider.java",
+      "sha256": "6422f0608387d5f8acfc8fe1c5f72dededfd2fea0929698fe63a0d1b66db7753",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\economy\\VaultEconomyProvider.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/gui/CoreGuiService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\gui\\CoreGuiService.java",
+      "sha256": "d38a1dd5eabbc28277df1a1dffa54c7d0a59ee1b5ad115e5d8a4e2ca8d5be445",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\gui\\CoreGuiService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/migration/LegacyDataMigrator",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\migration\\LegacyDataMigrator.java",
+      "sha256": "1c98b3e934d8fe3742ac76f1497d8717c84c69a306f91022bc501492572435d0",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\migration\\LegacyDataMigrator.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/model/CoreModels",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\model\\CoreModels.java",
+      "sha256": "19efa59f6dc48c57c97d5a5809d44e4d0cd5c3d2e904c99e9ebd9bdfa0306b10",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\model\\CoreModels.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/prestige/PrestigeService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\prestige\\PrestigeService.java",
+      "sha256": "0dfd933168e6dd3c9859a76fbe17e5e16178fe86683a5eb99b0895de5e260c30",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\prestige\\PrestigeService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/progression/EligibilityService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\EligibilityService.java",
+      "sha256": "e5328ad58cbcc4c461b970355c9618becf44fa65efc4cfc41ef18d1971b48ebe",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\EligibilityService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/progression/LeaderboardService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\LeaderboardService.java",
+      "sha256": "41670dedf3f8d921f67105a652f260f26f204e9eb52139121ddc91a2aa08528a",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\LeaderboardService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/progression/ObjectiveService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\ObjectiveService.java",
+      "sha256": "4f2e98c345fa36fa97ffb485df9dec6e5a278a370fc2506e94cbd441952949fb",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\ObjectiveService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/progression/SeasonService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\SeasonService.java",
+      "sha256": "9e06c173b5386e91a2db68ab04360e6546af5df64b5dae4dcfc91f1bd69e30a6",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\SeasonService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/progression/TeamPointsService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\TeamPointsService.java",
+      "sha256": "da32405e13723c60e6538e8b6181e692e288acb81affdb56fac7b8233038d917",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\progression\\TeamPointsService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/repository/CoreRepository",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\repository\\CoreRepository.java",
+      "sha256": "d2f2d2f2d63b6e593ac8a0b517b8b79c9f677cb452fecb801f41f2f80c01d6f1",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\repository\\CoreRepository.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/storage/TeamStorageAuditService",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\storage\\TeamStorageAuditService.java",
+      "sha256": "29dd910967cb031a3b990e84ce195f9bc02c3bfac36c2336515ed18f483ad334",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\storage\\TeamStorageAuditService.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/core/util/TeamOperationCoordinator",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\util\\TeamOperationCoordinator.java",
+      "sha256": "60af4fe8742a757467938bc70ca582d7d74d1af19ecfd1914427513acf648f08",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\core\\util\\TeamOperationCoordinator.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/database/Database",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\Database.java",
+      "sha256": "7fc29160ac9ba1650905cbbdce5c3daeadac2c5a9f28819f00ab1a7f14aed3f2",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\Database.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/database/H2Database",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\H2Database.java",
+      "sha256": "0d54fb1bb340b3aaad251d2e35d16dfe194a030972eeb648be18800f37919a4a",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\H2Database.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/database/MySqlDatabase",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\MySqlDatabase.java",
+      "sha256": "4cefc97612ff46f0fdb95171d46b76e1d41118feab53ee90d880c66b6a0b5d82",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\MySqlDatabase.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/database/PostgreSqlDatabase",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\PostgreSqlDatabase.java",
+      "sha256": "2e749d1b74259b085362ae0312f3d56eaaee99e1fd9189b0bdfb0107e8aef6a7",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\PostgreSqlDatabase.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/database/SQLiteDatabase",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\SQLiteDatabase.java",
+      "sha256": "cc7897aef60fbe3ffad913fffdd8afc276ec95cbb04fbd9c1bb4ee664e52787c",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\database\\SQLiteDatabase.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/gui/AlliesManager",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\AlliesManager.java",
+      "sha256": "e50d4de1fc87eef38bdca58bc0e2f705c1cdf0b2995057fe6534de539b96360b",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\AlliesManager.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/gui/EnemiesManager",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\EnemiesManager.java",
+      "sha256": "3e7626d59e3315208c74d708dba07accc3258142885ddd1d66817ef347cc6c94",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\EnemiesManager.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/gui/MembersManager",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\MembersManager.java",
+      "sha256": "2c227554fece280633f2344982682f8c99a20d97f6393cf494e1a7180bd2cb16",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\MembersManager.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/gui/NotInTeamManager",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\NotInTeamManager.java",
+      "sha256": "b193f74af0bd3305ba5969faabf822d0c44f60e742e6bda0ca312299d60ddcf2",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\NotInTeamManager.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/gui/TeamList",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\TeamList.java",
+      "sha256": "7ca2fd075570974ac1d336b8b57d1e72b41f14a4ff8ddf3369c06915daf0ff76",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\TeamList.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/gui/TeamManager",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\TeamManager.java",
+      "sha256": "8b0e470f2793b86f1abd3f10d79512fdd132fbeeb90b257616c87ee522906562",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\TeamManager.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/gui/WarpsManager",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\WarpsManager.java",
+      "sha256": "714c063d6251d7055562a064a76a6c879864ee96be05c22a2bf9341d94c9956d",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\gui\\WarpsManager.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/hooks/ApolloHook",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\ApolloHook.java",
+      "sha256": "ba7c0b11adbf4bda069ffee82a30cf098509a2d0f170e306124de935c8bbd51d",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\ApolloHook.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/hooks/FloodgateHook",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\FloodgateHook.java",
+      "sha256": "937c2699b90b67cc5a222d05a95a1577a6e9c08a079b7e301cf28fd4386bd37c",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\FloodgateHook.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/hooks/HuskHomesHook",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\HuskHomesHook.java",
+      "sha256": "f801d01adb277d444495397b955547814a43cbbe9b2c37d2ffbcc8bb9a7247aa",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\HuskHomesHook.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/hooks/LuckPermsHook",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\LuckPermsHook.java",
+      "sha256": "234f8a974a21afcce1c6b216aef00b01987597de18fc44159ac982c18cae561b",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\LuckPermsHook.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/hooks/PapiExpansion",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\PapiExpansion.java",
+      "sha256": "2fff88a221d0559d7d852eec84246f8d707106e2579df10dbba644326b7bd6cd",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\PapiExpansion.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/hooks/VaultHook",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\VaultHook.java",
+      "sha256": "cefd29c31328d5a2f890db07532a2e659816674beb76467d1ef880d12613799d",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\hooks\\VaultHook.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/listeners/LegacyChatPrivacyListener",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\LegacyChatPrivacyListener.java",
+      "sha256": "c213a9a743749a9fbcd59777ea23572f50ff71c6e7e3f48c27ced70f34e9fb3d",
+      "alternatives": []
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/listeners/PlayerChatEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerChatEvent.java",
+      "sha256": "c1a20c321021ef37fa05ac6efcdffa54b65f53cb776fa64e54180253907bccf1",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerChatEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/listeners/PlayerConnectEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerConnectEvent.java",
+      "sha256": "4f55baae8f863b18c1ff99daf6ee2faea01e0ddcafae166765e20e658f92c717",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerConnectEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/listeners/PlayerDamageEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerDamageEvent.java",
+      "sha256": "93e3c5187c852c774ea8e2ac670b1641aa3506d893a325814b97489f77389ebc",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerDamageEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/listeners/PlayerDisconnectEvent",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerDisconnectEvent.java",
+      "sha256": "b305abbe02ce52232ed12b27a20a0f014eaac25dffeb1a439c4b0c7b017b1922",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerDisconnectEvent.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/listeners/PlayerTeleportHelper",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerTeleportHelper.java",
+      "sha256": "9964aa34dc2b7bdaf8315b6783008a7781b4c561533783c74a319792d789722c",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\listeners\\PlayerTeleportHelper.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/migrator/EchestsMigrator",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\migrator\\EchestsMigrator.java",
+      "sha256": "7ba84e6e6d813c0fda780ff4448707a71f390889220a1c4ce195ddca2efa6338",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\migrator\\EchestsMigrator.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/migrator/Migrator",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\migrator\\Migrator.java",
+      "sha256": "3aa140157b2adf0605bed9b4b5f117e61d6a935acdc00994d718de319c5e358d",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\migrator\\Migrator.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/migrator/legacyModels/LegacyTeam",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\migrator\\legacyModels\\LegacyTeam.java",
+      "sha256": "10f40af2feeeab9d9351fad13fd27e631a55823c9e2b870bd3023d767d01dced",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\migrator\\legacyModels\\LegacyTeam.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/migrator/legacyModels/LegacyTeamWarp",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\migrator\\legacyModels\\LegacyTeamWarp.java",
+      "sha256": "dba6b959590fc98661e784e965bbc9e9fdfc8e33ebeeb933675f16570174011e",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\migrator\\legacyModels\\LegacyTeamWarp.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/Position",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\Position.java",
+      "sha256": "60f0860d0fef92e480d7432af0834dd4cbed20786f796518143c1b3a82e33ec7",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\Position.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/Preferences",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\Preferences.java",
+      "sha256": "adde3f82b50d7d19676eab7bed6e150daf1f69c56cb4d76bfb393bd41f1ab887",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\Preferences.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/Team",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\Team.java",
+      "sha256": "1759de1c8160a7d637b39e4d0111bb1491fe1343c92b6d054c23651eb1019bac",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\Team.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/TeamEnderChest",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamEnderChest.java",
+      "sha256": "ebcaba57140161d8eabcd190a964f0a204d67f78c5fcebad9038c7dc687eddef",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamEnderChest.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/TeamEnderChestBackup",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamEnderChestBackup.java",
+      "sha256": "575aa006a6ac7b037bf263e241532698bffd90dd0e2edc55eee00bbaf7581a59",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamEnderChestBackup.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/TeamHome",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamHome.java",
+      "sha256": "37660e9c06d7e7f238febdefc802d3fb82e71e2562d8a5525bdbe2aa2c9cba59",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamHome.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/TeamInvite",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamInvite.java",
+      "sha256": "9c4786d3d2f5cf7dd62abcaeafb0729d580d34d547b0c5abeaf9ff9e34980aa5",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamInvite.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/TeamPlayer",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamPlayer.java",
+      "sha256": "06b2cdad490eb46dc09661c468e411d5014e2b8b50bc5620256db2fc4e2f78cc",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamPlayer.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/TeamWarp",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamWarp.java",
+      "sha256": "261c863bc54b1c26c2b7081c3e6aa838912879af6d0eb53a96f78f5e32345e35",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\TeamWarp.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/models/User",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\User.java",
+      "sha256": "2702c84700a2af3dc9ff556213c9f3d133824ca6c23944dcce1329131cd7f849",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\models\\User.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/network/Broker",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\Broker.java",
+      "sha256": "86283dfb3c0fb76f802546e90303c3f2c7367c70f6be82d46fd0276ca67a79de",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\Broker.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/network/Message",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\Message.java",
+      "sha256": "baf3ccf0621b877673439c5caaa2deaecdf758926fa0477c5b1a25bbcb15b741",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\Message.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/network/MessageHandler",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\MessageHandler.java",
+      "sha256": "60972915100b25c0702d37e80ad74a51abfd37ee3c26c4101b736bdf8d6506bf",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\MessageHandler.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/network/Payload",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\Payload.java",
+      "sha256": "9ef0c11d9655fd889a33ea6e696791c4341f60f78ca61d80315d2af525d3e81f",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\Payload.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/network/PluginMessageBroker",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\PluginMessageBroker.java",
+      "sha256": "d83884d48c79943610403a89f45659e294be28f5d30be217813385d60fe71903",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\PluginMessageBroker.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/network/RedisBroker",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\RedisBroker.java",
+      "sha256": "ddb4acb074269905b84f9529e2d2963331bc2a95c20e7bbbdcff58983af13b78",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\network\\RedisBroker.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/EnderChestBackupManager",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\EnderChestBackupManager.java",
+      "sha256": "00e35f086f0c4ba3299e1c5a427c7df3059cd8e5a0cf9eb54ac3e9ca247dd00a",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\EnderChestBackupManager.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/TaskRunner",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\TaskRunner.java",
+      "sha256": "866801866ea6a66c3ef3d935b28256d65136195b5e0618d63383b57dffebc7a3",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\TaskRunner.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/TeamInviteUtil",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\TeamInviteUtil.java",
+      "sha256": "329425ab09207f7f386ab87de03f0749d20ed2da5078f6b9b19855d84d610b3f",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\TeamInviteUtil.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/TeamsStorage",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\TeamsStorage.java",
+      "sha256": "417afbaf8128311e5274589781ee60437549a021a64808698978d5c5d6dab390",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\TeamsStorage.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/UpdateCheck",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\UpdateCheck.java",
+      "sha256": "7253a75df5d446b15e787007a322fcc8ac874f5909081f579031e18a4e4810d1",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\UpdateCheck.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/UsersStorage",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\UsersStorage.java",
+      "sha256": "514369c28a1bee5d4c0cd70a6300e542ea45abf2da5a779405ebc2bb087b935d",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\UsersStorage.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/Utils",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\Utils.java",
+      "sha256": "51f552ec700badfc9a255af5aaf965d042468adde11380d2d5bfe28555278f5d",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\Utils.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/LuckPermsContexts/IsInTeamContext",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\IsInTeamContext.java",
+      "sha256": "7512f53f81c856af62e9ac0d9494e4d8b257b222dcf61db3e633c5ff4c0c0d9e",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\IsInTeamContext.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/LuckPermsContexts/TeamContext",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\TeamContext.java",
+      "sha256": "48987c94fe663b8524d47bbe3fe5759b6497b31ff57c0c3dac42ea6dc471a025",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\TeamContext.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/LuckPermsContexts/TeamOwnerContext",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\TeamOwnerContext.java",
+      "sha256": "c3315482b91424505763efa510649087cde65e50b23ea08737d74d95f82761ac",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\TeamOwnerContext.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/LuckPermsContexts/TeamPrestigeContext",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\TeamPrestigeContext.java",
+      "sha256": "60a9d2cd4a11a3c829b382d2fa66460ff3caccdce193f13e6297c0be9dbaa74e",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\TeamPrestigeContext.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/LuckPermsContexts/TeamRoleContext",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\TeamRoleContext.java",
+      "sha256": "fa7b3e51ee26b8c5b830c9e7dbd85f03181db9ebd6bf5f90a7cd9a09a1384210",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\LuckPermsContexts\\TeamRoleContext.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/gson/GsonUtils",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\gson\\GsonUtils.java",
+      "sha256": "1d290be78e0840060081158063776d43dcf5c79e4cd11892a137ad460d304a98",
+      "alternatives": [
+        "G:\\Github Repos\\Morph\\CoreTeams\\UltimateTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\gson\\GsonUtils.java"
+      ]
+    },
+    {
+      "class": "dev/xf3d3/ultimateteams/utils/gson/OffsetDateTimeConverter",
+      "source": "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\gson\\OffsetDateTimeConverter.java",
+      "sha256": "705a2f2d5cac0cb4d56dc5d8d0c951d3707386506848d0b986c1991050dca1cf",
+      "alternatives": [
+        "G:\\Github Repos\\CoreTeams\\CoreTeams\\src\\main\\java\\dev\\xf3d3\\ultimateteams\\utils\\gson\\OffsetDateTimeConverter.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [
+    "dev/xf3d3/ultimateteams/libraries/william278/desertwell/about/AboutMenu",
+    "dev/xf3d3/ultimateteams/libraries/william278/desertwell/util/ThrowingConsumer",
+    "dev/xf3d3/ultimateteams/libraries/william278/desertwell/util/UpdateChecker",
+    "dev/xf3d3/ultimateteams/libraries/william278/desertwell/util/Version",
+    "dev/xf3d3/ultimateteams/libraries/gson/ExclusionStrategy",
+    "dev/xf3d3/ultimateteams/libraries/gson/FieldAttributes",
+    "dev/xf3d3/ultimateteams/libraries/gson/FieldNamingPolicy",
+    "dev/xf3d3/ultimateteams/libraries/gson/FieldNamingStrategy",
+    "dev/xf3d3/ultimateteams/libraries/gson/FormattingStyle",
+    "dev/xf3d3/ultimateteams/libraries/gson/Gson",
+    "dev/xf3d3/ultimateteams/libraries/gson/GsonBuilder",
+    "dev/xf3d3/ultimateteams/libraries/gson/InstanceCreator",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonArray",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonDeserializationContext",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonDeserializer",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonElement",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonIOException",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonNull",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonObject",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonParseException",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonParser",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonPrimitive",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonSerializationContext",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonSerializer",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonStreamParser",
+    "dev/xf3d3/ultimateteams/libraries/gson/JsonSyntaxException",
+    "dev/xf3d3/ultimateteams/libraries/gson/LongSerializationPolicy",
+    "dev/xf3d3/ultimateteams/libraries/gson/ReflectionAccessFilter",
+    "dev/xf3d3/ultimateteams/libraries/gson/Strictness",
+    "dev/xf3d3/ultimateteams/libraries/gson/ToNumberPolicy",
+    "dev/xf3d3/ultimateteams/libraries/gson/ToNumberStrategy",
+    "dev/xf3d3/ultimateteams/libraries/gson/TypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/TypeAdapterFactory",
+    "dev/xf3d3/ultimateteams/libraries/gson/annotations/Expose",
+    "dev/xf3d3/ultimateteams/libraries/gson/annotations/JsonAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/annotations/SerializedName",
+    "dev/xf3d3/ultimateteams/libraries/gson/annotations/Since",
+    "dev/xf3d3/ultimateteams/libraries/gson/annotations/Until",
+    "dev/xf3d3/ultimateteams/libraries/gson/annotations/package-info",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/ConstructorConstructor",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/Excluder",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/GsonBuildConfig",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/GsonTypes",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/JavaVersion",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/JsonReaderInternalAccess",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/LazilyParsedNumber",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/LinkedTreeMap",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/NonNullElementWrapperList",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/NumberLimits",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/ObjectConstructor",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/PreJava9DateFormatProvider",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/Primitives",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/ReflectionAccessFilterHelper",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/Streams",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/TroubleshootingGuide",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/UnsafeAllocator",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/ArrayTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/CollectionTypeAdapterFactory",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/DefaultDateTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/EnumTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/JsonAdapterAnnotationTypeAdapterFactory",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/JsonElementTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/JsonTreeReader",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/JsonTreeWriter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/MapTypeAdapterFactory",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/NumberTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/ObjectTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/ReflectiveTypeAdapterFactory",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/SerializationDelegatingTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/TreeTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/TypeAdapterRuntimeTypeWrapper",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/TypeAdapters",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/bind/util/ISO8601Utils",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/package-info",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/reflect/ReflectionHelper",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/sql/SqlDateTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/sql/SqlTimeTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/sql/SqlTimestampTypeAdapter",
+    "dev/xf3d3/ultimateteams/libraries/gson/internal/sql/SqlTypesSupport",
+    "dev/xf3d3/ultimateteams/libraries/gson/package-info",
+    "dev/xf3d3/ultimateteams/libraries/gson/reflect/TypeToken",
+    "dev/xf3d3/ultimateteams/libraries/gson/reflect/package-info",
+    "dev/xf3d3/ultimateteams/libraries/gson/stream/JsonReader",
+    "dev/xf3d3/ultimateteams/libraries/gson/stream/JsonScope",
+    "dev/xf3d3/ultimateteams/libraries/gson/stream/JsonToken",
+    "dev/xf3d3/ultimateteams/libraries/gson/stream/JsonWriter",
+    "dev/xf3d3/ultimateteams/libraries/gson/stream/MalformedJsonException",
+    "dev/xf3d3/ultimateteams/libraries/gson/stream/package-info",
+    "dev/xf3d3/ultimateteams/libraries/bstats/bukkit/Metrics",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/DynamicGuiElement",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/GuiBackElement",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/GuiElement",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/GuiElementGroup",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/GuiPageElement",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/GuiStateElement",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/GuiStorageElement",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/GuiView",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/InventoryGui",
+    "dev/xf3d3/ultimateteams/libraries/inventorygui/inventorygui/StaticGuiElement",
+    "dev/xf3d3/ultimateteams/libraries/folialib/FoliaLib",
+    "dev/xf3d3/ultimateteams/libraries/folialib/enums/EntityTaskResult",
+    "dev/xf3d3/ultimateteams/libraries/folialib/enums/ImplementationType",
+    "dev/xf3d3/ultimateteams/libraries/folialib/impl/FoliaImplementation",
+    "dev/xf3d3/ultimateteams/libraries/folialib/impl/LegacyPaperImplementation",
+    "dev/xf3d3/ultimateteams/libraries/folialib/impl/LegacySpigotImplementation",
+    "dev/xf3d3/ultimateteams/libraries/folialib/impl/PaperImplementation",
+    "dev/xf3d3/ultimateteams/libraries/folialib/impl/PlatformScheduler",
+    "dev/xf3d3/ultimateteams/libraries/folialib/impl/ServerImplementation",
+    "dev/xf3d3/ultimateteams/libraries/folialib/impl/SpigotImplementation",
+    "dev/xf3d3/ultimateteams/libraries/folialib/impl/UnsupportedImplementation",
+    "dev/xf3d3/ultimateteams/libraries/folialib/type/Ref",
+    "dev/xf3d3/ultimateteams/libraries/folialib/util/FoliaLibOptions",
+    "dev/xf3d3/ultimateteams/libraries/folialib/util/ImplementationTestsUtil",
+    "dev/xf3d3/ultimateteams/libraries/folialib/util/InvalidTickDelayNotifier",
+    "dev/xf3d3/ultimateteams/libraries/folialib/util/TimeConverter",
+    "dev/xf3d3/ultimateteams/libraries/folialib/wrapper/task/WrappedBukkitTask",
+    "dev/xf3d3/ultimateteams/libraries/folialib/wrapper/task/WrappedFoliaTask",
+    "dev/xf3d3/ultimateteams/libraries/folialib/wrapper/task/WrappedLegacyBukkitTask",
+    "dev/xf3d3/ultimateteams/libraries/folialib/wrapper/task/WrappedTask",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFBrigadierManager",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFBukkitHelpTopic",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFBukkitListener",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFBukkitLocalesListener",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFBukkitScheduler",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFBukkitUtil",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFFoliaScheduler",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFPaperScheduler",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFPatterns",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ACFUtil",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/AnnotationLookups",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/AnnotationProcessor",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/Annotations",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BaseCommand",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitCommandCompletionContext",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitCommandCompletions",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitCommandContexts",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitCommandContexts_1_12",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitCommandExecutionContext",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitCommandIssuer",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitCommandManager",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitConditionContext",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitLocales",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitMessageFormatter",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitRegisteredCommand",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/BukkitRootCommand",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandCompletionContext",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandCompletionFilter",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandCompletionTextLookupException",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandCompletions",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandConditions",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandContexts",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandExecutionContext",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandHelp",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandHelpFormatter",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandIssuer",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandManager",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandOperationContext",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandParameter",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandReplacements",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/CommandRouter",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ConditionContext",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ConditionFailedException",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ExceptionHandler",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ForwardingCommand",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/HelpEntry",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/InvalidCommandArgument",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/InvalidCommandContextException",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/IssuerLocaleChangedCallback",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/Locales",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/LogLevel",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/MessageFormatter",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/MessageKeys",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/MessageType",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/MinecraftMessageKeys",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/PaperAsyncTabCompleteHandler",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/PaperBrigadierManager",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/PaperCommandCompletions",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/PaperCommandContexts",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/PaperCommandManager",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ProxyCommandMap",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/RegisteredCommand",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/RootCommand",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/ShowCommandHelp",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/UnresolvedDependencyException",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/UnstableAPI",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/CatchAll",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/CatchUnknown",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/CommandAlias",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/CommandCompletion",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/CommandPermission",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Conditions",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/ConsumesRest",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Default",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Dependency",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Description",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Flags",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/HelpCommand",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/HelpSearchTags",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Name",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Optional",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/PreCommand",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Private",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Single",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Split",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Subcommand",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Syntax",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/UnknownHandler",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/annotation/Values",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/apachecommonslang/ApacheCommonsExceptionUtil",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/apachecommonslang/ApacheCommonsLangUtil",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/bukkit/contexts/OnlinePlayer",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/contexts/ContextResolver",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/contexts/IssuerAwareContextResolver",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/contexts/IssuerOnlyContextResolver",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/contexts/OnlinePlayer",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/contexts/OptionalContextResolver",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/contexts/SenderAwareContextResolver",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/expiringmap/EntryLoader",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/expiringmap/ExpirationListener",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/expiringmap/ExpirationPolicy",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/expiringmap/ExpiringEntryLoader",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/expiringmap/ExpiringMap",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/expiringmap/ExpiringValue",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/expiringmap/internal/Assert",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/expiringmap/internal/NamedThreadFactory",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/timings/EmptyTiming",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/timings/MCTiming",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/timings/Minecraft18Timing",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/timings/MinecraftTiming",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/timings/SpigotTiming",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/timings/TimingManager",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/timings/TimingType",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/util/DelegatingMap",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/lib/util/Table",
+    "dev/xf3d3/ultimateteams/libraries/aikar/commands/processors/ConditionsProcessor",
+    "dev/xf3d3/ultimateteams/libraries/aikar/locales/LanguageTable",
+    "dev/xf3d3/ultimateteams/libraries/aikar/locales/LocaleManager",
+    "dev/xf3d3/ultimateteams/libraries/aikar/locales/MessageKey",
+    "dev/xf3d3/ultimateteams/libraries/aikar/locales/MessageKeyProvider",
+    "dev/xf3d3/ultimateteams/libraries/aikar/locales/UTF8Control",
+    "dev/xf3d3/ultimateteams/libraries/minedown/adventure/MineDown",
+    "dev/xf3d3/ultimateteams/libraries/minedown/adventure/MineDownParser",
+    "dev/xf3d3/ultimateteams/libraries/minedown/adventure/MineDownStringifier",
+    "dev/xf3d3/ultimateteams/libraries/minedown/adventure/Replacer",
+    "dev/xf3d3/ultimateteams/libraries/minedown/adventure/Util",
+    "dev/xf3d3/ultimateteams/libraries/json/CDL",
+    "dev/xf3d3/ultimateteams/libraries/json/Cookie",
+    "dev/xf3d3/ultimateteams/libraries/json/CookieList",
+    "dev/xf3d3/ultimateteams/libraries/json/HTTP",
+    "dev/xf3d3/ultimateteams/libraries/json/HTTPTokener",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONArray",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONException",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONML",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONMLParserConfiguration",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONObject",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONPointer",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONPointerException",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONPropertyIgnore",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONPropertyName",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONString",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONStringer",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONTokener",
+    "dev/xf3d3/ultimateteams/libraries/json/JSONWriter",
+    "dev/xf3d3/ultimateteams/libraries/json/Property",
+    "dev/xf3d3/ultimateteams/libraries/json/XML",
+    "dev/xf3d3/ultimateteams/libraries/json/XMLParserConfiguration",
+    "dev/xf3d3/ultimateteams/libraries/json/XMLTokener",
+    "dev/xf3d3/ultimateteams/libraries/json/XMLXsiTypeConverter",
+    "dev/xf3d3/ultimateteams/libraries/bstats/MetricsBase",
+    "dev/xf3d3/ultimateteams/libraries/bstats/charts/AdvancedBarChart",
+    "dev/xf3d3/ultimateteams/libraries/bstats/charts/AdvancedPie",
+    "dev/xf3d3/ultimateteams/libraries/bstats/charts/CustomChart",
+    "dev/xf3d3/ultimateteams/libraries/bstats/charts/DrilldownPie",
+    "dev/xf3d3/ultimateteams/libraries/bstats/charts/MultiLineChart",
+    "dev/xf3d3/ultimateteams/libraries/bstats/charts/SimpleBarChart",
+    "dev/xf3d3/ultimateteams/libraries/bstats/charts/SimplePie",
+    "dev/xf3d3/ultimateteams/libraries/bstats/charts/SingleLineChart",
+    "dev/xf3d3/ultimateteams/libraries/bstats/config/MetricsConfig",
+    "dev/xf3d3/ultimateteams/libraries/bstats/json/JsonObjectBuilder"
+  ],
+  "matching_local_jars": [],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

@@ -1,0 +1,109 @@
+name: CoreTeams
+version: "1.0.1"
+main: dev.xf3d3.ultimateteams.UltimateTeams
+api-version: '26.2'
+prefix: CoreTeams
+website: "https://github.com/xF3d33/UltimateTeams"
+authors: [ xF3d3, BMS ]
+contributors: [ dei2004, gbpii, R00tB33rMan, bestzige, Alexteens24, lumen-fire ]
+description: The BMS Survival fork of UltimateTeams with secure Prestige, bank, progression, shared team vaults, and staff investigation.
+provides: [ UltimateTeams ]
+folia-supported: true
+softdepend:
+  - 'PlaceholderAPI'
+  - 'floodgate'
+  - 'HuskHomes'
+  - 'Vault'
+libraries:
+  - 'com.mysql:mysql-connector-j:9.5.0'
+  - 'org.mariadb.jdbc:mariadb-java-client:3.4.1'
+  - 'org.xerial:sqlite-jdbc:3.51.0.0'
+  - 'com.h2database:h2:2.4.240'
+  - 'com.zaxxer:HikariCP:7.0.2'
+  - 'org.postgresql:postgresql:42.7.8'
+  - 'redis.clients:jedis:7.1.0'
+
+permissions:
+  ultimateteams.player:
+    default: true
+    children:
+      ultimateteams.maxteamsize.group1: true
+      ultimateteams.team.gui: true
+      ultimateteams.team.create: true
+      ultimateteams.team.rename: true
+      ultimateteams.team.warp: true
+      ultimateteams.team.setwarp: true
+      ultimateteams.team.delwarp: true
+      ultimateteams.team.disband: true
+      ultimateteams.team.invite.send: true
+      ultimateteams.team.invite.accept: true
+      ultimateteams.team.invite.deny: true
+      ultimateteams.team.sethome: true
+      ultimateteams.team.delhome: true
+      ultimateteams.team.home: true
+      ultimateteams.team.pvp: true
+      ultimateteams.team.enemy.add: true
+      ultimateteams.team.enemy.remove: true
+      ultimateteams.team.ally.add: true
+      ultimateteams.team.ally.remove: true
+      ultimateteams.team.leave: true
+      ultimateteams.team.kick: true
+      ultimateteams.team.list: true
+      ultimateteams.team.transfer: true
+      ultimateteams.team.prefix: true
+      ultimateteams.team.info: true
+      ultimateteams.team.promote: true
+      ultimateteams.team.demote: true
+      ultimateteams.team.echest: true
+      ultimateteams.team.permissions.add: true
+      ultimateteams.team.permissions.remove: true
+      ultimateteams.allychat: true
+      ultimateteams.teamchat: true
+      ultimateteams.team.deposit: true
+      ultimateteams.team.withdraw: true
+      ultimateteams.invites.enable: true
+      ultimateteams.invites.disable: true
+      ultimateteams.team.fee.see: true
+      ultimateteams.team.fee.set: true
+      ultimateteams.team.fee.disable: true
+      ultimateteams.team.motd.set: true
+      ultimateteams.team.motd.disable: true
+      ultimateteams.team.prestige: true
+      ultimateteams.team.objectives: true
+      ultimateteams.team.top: true
+
+  ultimateteams.defaultsop:
+    default: op
+    children:
+      ultimateteams.admin.about: true
+      ultimateteams.admin.reload: true
+      ultimateteams.admin.migrate: true
+      ultimateteams.admin.team.disband: true
+      ultimateteams.admin.team.join: true
+      ultimateteams.bypass.pvp: true
+      ultimateteams.bypass.homecooldown: true
+      ultimateteams.bypass.chatcooldown: true
+      ultimateteams.bypass.warpcooldown: true
+      ultimateteams.chat.spy: true
+      ultimateteams.admin.audit: true
+      ultimateteams.admin.audit.global: true
+      ultimateteams.admin.audit.team: true
+      ultimateteams.admin.audit.player: true
+      ultimateteams.admin.audit.finance: true
+      ultimateteams.admin.audit.storage: true
+      ultimateteams.admin.audit.rewards: true
+      ultimateteams.admin.audit.alerts: true
+      ultimateteams.admin.prestige.view: true
+      ultimateteams.admin.prestige.set: true
+      ultimateteams.admin.prestige.add: true
+      ultimateteams.admin.prestige.remove: true
+      ultimateteams.admin.points.view: true
+      ultimateteams.admin.points.add: true
+      ultimateteams.admin.points.remove: true
+      ultimateteams.admin.objective.complete: true
+      ultimateteams.admin.objective.revoke: true
+      ultimateteams.admin.bank.adjust: true
+      ultimateteams.admin.reward.retry: true
+      ultimateteams.admin.reward.resolve: true
+      ultimateteams.admin.season.manage: true
+      ultimateteams.bypass.memberlimit: true

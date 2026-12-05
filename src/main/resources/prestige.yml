@@ -1,0 +1,100 @@
+enabled: true
+default-level: 1
+maximum-level: 10
+
+bank:
+  capacity-enabled: true
+  allow-partial-deposit: false
+  minimum-transaction: 1
+  maximum-single-deposit: -1
+  maximum-single-withdrawal: -1
+  leader-daily-withdrawal-limit: -1
+  manager-daily-withdrawal-limit: 1000000
+  large-withdrawal-confirmation-threshold: 5000000
+
+team-disband:
+  bank-policy: BLOCK_IF_NONZERO
+
+eligible-member:
+  enabled: true
+  minimum-team-tenure-hours: 72
+  minimum-total-server-playtime-hours: 8
+  minimum-recent-playtime-hours: 2
+  recent-playtime-window-days: 14
+  owner-always-eligible: true
+  banned-player-eligible: false
+  reset-team-tenure-on-leave-and-rejoin: true
+
+rewards:
+  command-dispatch-enabled: true
+  shard-command: "picurrency give %team_leader% shard %shard_amount%"
+  retry-ambiguous-automatically: false
+
+storage-tiers:
+  0: { name: "Base", containers: 1, rows-per-container: 2 }
+  1: { name: "Tier I", containers: 1, rows-per-container: 3 }
+  2: { name: "Tier II", containers: 1, rows-per-container: 4 }
+  3: { name: "Tier III", containers: 1, rows-per-container: 5 }
+  4: { name: "MAX", containers: 1, rows-per-container: 6 }
+
+levels:
+  1:
+    name: Starter
+    badge: "[I]"
+    cost: 0
+    requirements: { minimum-eligible-members: 0, minimum-team-age-hours: 0, lifetime-team-points: 0, completed-objectives: 0, major-achievements: 0 }
+    rewards: { member-limit: 6, bank-capacity: 2500000, warp-limit: 1, storage-tier: 0, shard-amount: 0, commands: [] }
+  2:
+    name: Established
+    badge: "[II]"
+    cost: 1000000
+    requirements: { minimum-eligible-members: 0, minimum-team-age-hours: 24, lifetime-team-points: 0, completed-objectives: 0, major-achievements: 0 }
+    rewards: { member-limit: 8, bank-capacity: 5000000, warp-limit: 1, storage-tier: 0, shard-amount: 10, commands: ["picurrency give %team_leader% shard %shard_amount%"] }
+  3:
+    name: Rising
+    badge: "[III]"
+    cost: 2500000
+    requirements: { minimum-eligible-members: 2, minimum-team-age-hours: 72, lifetime-team-points: 5, completed-objectives: 0, major-achievements: 0 }
+    rewards: { member-limit: 8, bank-capacity: 10000000, warp-limit: 1, storage-tier: 0, shard-amount: 15, commands: ["picurrency give %team_leader% shard %shard_amount%"] }
+  4:
+    name: Veteran
+    badge: "[IV]"
+    cost: 5000000
+    requirements: { minimum-eligible-members: 3, minimum-team-age-hours: 168, lifetime-team-points: 12, completed-objectives: 1, major-achievements: 0 }
+    rewards: { member-limit: 10, bank-capacity: 20000000, warp-limit: 1, storage-tier: 1, shard-amount: 20, commands: ["picurrency give %team_leader% shard %shard_amount%"] }
+  5:
+    name: Elite
+    badge: "[V]"
+    cost: 10000000
+    requirements: { minimum-eligible-members: 4, minimum-team-age-hours: 240, lifetime-team-points: 25, completed-objectives: 2, major-achievements: 0 }
+    rewards: { member-limit: 10, bank-capacity: 40000000, warp-limit: 2, storage-tier: 1, shard-amount: 35, commands: ["picurrency give %team_leader% shard %shard_amount%"] }
+  6:
+    name: Renowned
+    badge: "[VI]"
+    cost: 20000000
+    requirements: { minimum-eligible-members: 4, minimum-team-age-hours: 336, lifetime-team-points: 45, completed-objectives: 3, major-achievements: 0 }
+    rewards: { member-limit: 12, bank-capacity: 70000000, warp-limit: 2, storage-tier: 2, shard-amount: 40, commands: ["picurrency give %team_leader% shard %shard_amount%"] }
+  7:
+    name: Master
+    badge: "[VII]"
+    cost: 35000000
+    requirements: { minimum-eligible-members: 5, minimum-team-age-hours: 504, lifetime-team-points: 70, completed-objectives: 4, major-achievements: 1 }
+    rewards: { member-limit: 12, bank-capacity: 110000000, warp-limit: 3, storage-tier: 2, shard-amount: 50, commands: ["picurrency give %team_leader% shard %shard_amount%"] }
+  8:
+    name: Legendary
+    badge: "[VIII]"
+    cost: 55000000
+    requirements: { minimum-eligible-members: 5, minimum-team-age-hours: 720, lifetime-team-points: 100, completed-objectives: 5, major-achievements: 1 }
+    rewards: { member-limit: 14, bank-capacity: 175000000, warp-limit: 3, storage-tier: 3, shard-amount: 75, commands: ["picurrency give %team_leader% shard %shard_amount%"] }
+  9:
+    name: Mythic
+    badge: "[IX]"
+    cost: 80000000
+    requirements: { minimum-eligible-members: 6, minimum-team-age-hours: 1080, lifetime-team-points: 140, completed-objectives: 6, major-achievements: 2 }
+    rewards: { member-limit: 14, bank-capacity: 275000000, warp-limit: 4, storage-tier: 3, shard-amount: 100, commands: ["picurrency give %team_leader% shard %shard_amount%"] }
+  10:
+    name: Sovereign
+    badge: "[X]"
+    cost: 120000000
+    requirements: { minimum-eligible-members: 6, minimum-team-age-hours: 1440, lifetime-team-points: 200, completed-objectives: 8, major-achievements: 3 }
+    rewards: { member-limit: 16, bank-capacity: 500000000, warp-limit: 5, storage-tier: 4, shard-amount: 150, commands: ["picurrency give %team_leader% shard %shard_amount%"] }

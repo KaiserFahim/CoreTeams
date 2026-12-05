@@ -1,0 +1,16 @@
+prefix: '&8[&bCoreTeams&8] '
+no-team: '&cYou are not in a team.'
+not-leader: '&cOnly the team leader can do that.'
+member-cap-reached: '&cThis team is full: %current%/%limit% members.'
+bank-capacity-reached: '&cDeposit denied. Bank: %balance% / %capacity%; remaining
+  %remaining%; attempted %amount%.'
+deposit-success: '&aDeposited %amount%. Team bank: %balance% / %capacity%.'
+withdraw-success: '&aWithdrew %amount%. Team bank: %balance%.'
+transaction-failed: '&cThe transaction could not be completed safely. No value was
+  intentionally lost. Reference: %correlation%.'
+prestige-locked: '&cPrestige is locked: %requirements%.'
+prestige-success: '&aYour team advanced to %badge% %name%! Cost: %cost%.'
+prestige-processing: '&eA team upgrade is already processing.'
+prestige-max: '&eYour team is already at maximum Prestige.'
+objective-completed: '&aTeam objective completed: %objective% (+%points% points).'
+reward-failed: '&ePrestige succeeded, but an external reward needs staff review.'

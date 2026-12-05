@@ -1,0 +1,142 @@
+main_command: team
+luckperms_hook: false
+use_huskhomes: false
+floodgate_hook: false
+apollo_hook: true
+gui:
+  enable: true
+  use_gui_for_team_list: false
+  sort_by_most_players: true
+database:
+  type: SQLITE
+  mysql:
+    credentials:
+      host: localhost
+      port: 3306
+      database: ultimate_teams
+      username: root
+      password: REDACTED_CONFIGURE_LOCALLY
+      parameters: ?autoReconnect=true&useSSL=false&useUnicode=true&characterEncoding=UTF-8
+    connection_pool:
+      size: 12
+      idle: 12
+      lifetime: 1800000
+      keepalive: 30000
+      timeout: 20000
+  table_names:
+    user_data: coreteams_users
+    team_data: coreteams_teams
+cross_server:
+  enable: false
+  server_name: Survival
+  cluster_id: main
+  broker: PLUGIN_MESSAGE
+  redis:
+    host: localhost
+    port: 6379
+    password: ''
+    use_ssl: false
+placeholder:
+  not_in_a_team: Not in a team
+team:
+  cancel_tp: true
+  name:
+    allow_color_codes: false
+    require_perm_for_color_codes: false
+    min_length: 4
+    max_length: 10
+    regex:
+      enable: false
+      value: '[a-zA-Z]+'
+  join:
+    announce: true
+  leave:
+    announce: true
+  size:
+    default_max_team_size: 8
+    stack_members: false
+  home:
+    enabled: true
+    tp_delay: 3
+    cool_down:
+      enabled: true
+      time: 120
+  pvp:
+    enabled: true
+    bypass_permission: true
+    default_allow_pvp: false
+  warp:
+    enable: true
+    tp_delay: 3
+    limit: 2
+    stack_warps: false
+    cool_down:
+      enabled: true
+      time: 120
+  chat:
+    enabled: true
+    prefix: '&6[&3TC&6]&r %TEAM% %PLAYER%:'
+  allies:
+    enabled: true
+    max_allies: 4
+    chat:
+      enabled: true
+      prefix: '&6[&eAC&6]&r'
+  enemies:
+    enabled: true
+    max_enemies: 2
+  prefix:
+    allow_color_codes: true
+    require_perm_for_color_codes: false
+    min_length: 3
+    max_length: 8
+    regex:
+      enable: false
+      value: '[a-zA-Z]+'
+    disallowed_tags:
+    - Gamers
+    - Rise
+    - Up
+    prefix_add_space_after: false
+    prefix_add_brackets: false
+    brackets_opening: '&f['
+    brackets_closing: '&f]'
+  motd:
+    enable: true
+    send_on_join: true
+    allow_colors: false
+    colors_require_perm: false
+    length:
+      min: 5
+      max: 30
+    regex:
+      enable: false
+      value: '[a-zA-Z]+'
+  echest:
+    enabled: true
+    rows: 3
+    migrate: false
+chat:
+  chat_spy:
+    enabled: true
+    prefix: '&6[&cSPY&6]&r'
+economy:
+  enable: false
+  team_create:
+    enabled: false
+    cost: 100.0
+  team_bank:
+    enabled: false
+    bank_limit: false
+    limit: 20000.0
+  team_join_fee:
+    enabled: false
+    default_value: 100.0
+    max_fee: 10000.0
+plugin_update_notifications:
+  enabled: true
+general:
+  run_auto_invite_wipe_task: true
+  run_auto_invite_wipe_task_log: true
+  echest_backup_log: true
+  developer_debug_mode: false

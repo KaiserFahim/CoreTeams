@@ -1,0 +1,29 @@
+enabled: true
+server-id: bms-survival
+require-audit-for-financial-mutations: true
+require-audit-for-prestige-mutations: true
+retention:
+  normal-days: 180
+  critical-days: 365
+  storage-detail-days: 30
+  storage-summary-days: 180
+cleanup:
+  enabled: true
+  interval-hours: 24
+  batch-size: 5000
+gui:
+  page-size: 45
+logging:
+  denied-player-actions: true
+  routine-gui-navigation: false
+storage-audit:
+  enabled: true
+  mode: SESSION_DIFF
+  capture-item-snapshots: true
+  detailed-retention-days: 30
+  summary-retention-days: 180
+alerts:
+  failed-withdrawals-threshold: 5
+  failed-withdrawals-window-minutes: 10
+  member-churn-threshold: 5
+  member-churn-window-hours: 24

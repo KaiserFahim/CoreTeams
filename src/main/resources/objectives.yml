@@ -1,0 +1,29 @@
+evaluation:
+  enabled: true
+  interval-minutes: 5
+
+objectives:
+  active-week:
+    display-name: "Active Together"
+    material: CLOCK
+    type: PLAYTIME_TOTAL
+    target: 50
+    points: 5
+    major-achievement: false
+    repeatable: false
+    repeat-limit-per-season: 1
+  official-event-win:
+    display-name: "Event Champions"
+    material: NETHER_STAR
+    type: MANUAL_ACHIEVEMENT
+    target: 1
+    points: 15
+    major-achievement: true
+    repeatable: true
+    repeat-limit-per-season: 3
+
+pvp-objectives:
+  enabled: false
+  same-victim-daily-limit: 2
+  victim-cooldown-minutes: 60
+  minimum-account-playtime-hours: 8
